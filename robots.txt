@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /
+# До підтвердження адреси, контактів і домену сайт закритий від індексації.
+# Після запуску замінити на:
+# User-agent: *
+# Allow: /
+# Sitemap: https://ДОМЕН/sitemap-index.xml
